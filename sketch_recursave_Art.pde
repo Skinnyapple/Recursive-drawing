@@ -24,11 +24,11 @@ void drawCircle(float radius) {
 
   // Square 
   float squareSize = radius * sqrt(2);
-  drawSquare(squareSize);
+  drawSquare(squareSize); 
 }
 
 void drawSquare(float size) {
-  if (size < 1) return;
+  if (size < 1) return; // stop when pixels can't load anymore
 
   rectMode(CENTER);
   rect(0, 0, size, size);
@@ -37,3 +37,4 @@ void drawSquare(float size) {
   float newRadius = size / 2;
   drawCircle(newRadius);
 }
+
